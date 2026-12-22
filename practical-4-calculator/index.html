@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator">
+    <h1>Simple Calculator</h1>
+
+    <div class="input-group">
+      <label for="num1">First Number</label>
+      <input type="number" id="num1" placeholder="Enter first number" step="any">
+    </div>
+
+    <div class="input-group">
+      <label for="num2">Second Number</label>
+      <input type="number" id="num2" placeholder="Enter second number" step="any">
+    </div>
+
+    <div class="buttons">
+      <button type="button" data-op="add">+ Add</button>
+      <button type="button" data-op="subtract">- Subtract</button>
+      <button type="button" data-op="multiply">× Multiply</button>
+      <button type="button" data-op="divide">÷ Divide</button>
+    </div>
+
+    <button type="button" id="clear-btn" class="clear-btn">Clear</button>
+
+    <div id="result" class="result-box">Result: -</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
