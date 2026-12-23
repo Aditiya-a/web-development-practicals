@@ -3,14 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Aditya Raj | Personal Portfolio</title>
+  <title>Aditya Raj — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <div class="nav-container">
-      <h1 class="logo">Aditya Raj</h1>
-      <nav>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand">Aditya Raj</a>
+      <nav class="nav-links" aria-label="Main navigation">
         <a href="#home">Home</a>
         <a href="#about">About Me</a>
         <a href="#education">Education</a>
@@ -18,92 +21,157 @@
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
       </nav>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+        Dark Mode
+      </button>
     </div>
   </header>
 
-  <main>
-    <section id="home" class="card home-section">
-      <img src="photo.png" alt="Aditya Raj" class="profile-photo">
-      <div class="home-text">
-        <h2>Hello, I'm Aditya Raj</h2>
-        <p>
-          Welcome to my personal portfolio website built with HTML, CSS, and JavaScript.
+  <main class="container">
+    <section id="home" class="hero card">
+      <div class="hero-media">
+        <img src="photo.png" alt="Aditya Raj" class="profile-photo">
+      </div>
+      <div class="hero-content">
+        <span class="eyebrow">Web Development Portfolio</span>
+        <h1>Aditya Raj</h1>
+        <p class="lead">
+          Building clean, responsive, and structured web interfaces using core HTML, CSS, and JavaScript.
         </p>
-        <button type="button" id="greet-btn">Say Hello</button>
-        <p id="greet-message" class="js-message"></p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="https://github.com/Aditiya-a" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            GitHub Profile
+          </a>
+          <button type="button" id="greet-btn" class="btn btn-ghost">Say Hello</button>
+        </div>
+        <p id="greet-message" class="status-text" aria-live="polite"></p>
       </div>
     </section>
 
-    <section id="about" class="card">
-      <h2>About Me</h2>
-      <p>
-        I am Aditya Raj, currently learning web development and practicing frontend fundamentals
-        through hands-on projects.
+    <section id="about" class="card section-block">
+      <div class="section-header">
+        <h2>About Me</h2>
+      </div>
+      <p class="body-copy">
+        I am Aditya Raj, focused on developing strong fundamentals in frontend web development.
+        I enjoy turning practical concepts into clean, maintainable pages with semantic markup,
+        thoughtful layout, and straightforward JavaScript functionality.
       </p>
     </section>
 
-    <section id="education" class="card">
-      <h2>Education</h2>
-      <ul class="edu-list">
-        <li>
-          <strong>Undergraduate Degree (Ongoing)</strong>
-        </li>
-        <li>
-          <strong>Class 12 (Senior Secondary)</strong>
-        </li>
-        <li>
-          <strong>Class 10 (Secondary)</strong>
-        </li>
-      </ul>
+    <section id="education" class="card section-block">
+      <div class="section-header">
+        <h2>Education</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-body">
+            <h3>Undergraduate Degree</h3>
+            <p class="muted">Currently Pursuing</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-body">
+            <h3>Senior Secondary (Class 12)</h3>
+            <p class="muted">Completed</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-body">
+            <h3>Secondary (Class 10)</h3>
+            <p class="muted">Completed</p>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <section id="skills" class="card">
-      <h2>Skills</h2>
-      <ul class="skills-list">
-        <li>HTML5</li>
-        <li>CSS3</li>
-        <li>JavaScript</li>
-        <li>Git &amp; GitHub</li>
-      </ul>
+    <section id="skills" class="card section-block">
+      <div class="section-header">
+        <h2>Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>HTML5</h3>
+          <p>Semantic structure, accessible forms, tables, and media elements.</p>
+        </div>
+        <div class="skill-card">
+          <h3>CSS3</h3>
+          <p>Flexbox, CSS Grid, responsive layouts, and clean typography.</p>
+        </div>
+        <div class="skill-card">
+          <h3>JavaScript</h3>
+          <p>DOM manipulation, event handling, and interactive UI logic.</p>
+        </div>
+        <div class="skill-card">
+          <h3>Git &amp; GitHub</h3>
+          <p>Version control, branching, and publishing repositories.</p>
+        </div>
+      </div>
     </section>
 
-    <section id="projects" class="card">
-      <h2>Projects</h2>
+    <section id="projects" class="card section-block">
+      <div class="section-header">
+        <h2>Projects</h2>
+      </div>
       <div class="projects-grid">
-        <div class="project-item">
+        <article class="project-card">
+          <div class="project-meta">HTML</div>
           <h3>Student Registration Form</h3>
-          <p>An HTML registration page with form inputs and a student records table.</p>
-        </div>
-        <div class="project-item">
+          <p>Structured registration form with input validation, radio controls, dropdowns, and a student records table.</p>
+          <a href="../practical-2-registration-form/registration.html" class="project-link">Open Project &rarr;</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta">HTML &amp; CSS</div>
           <h3>College Webpage</h3>
-          <p>A college webpage styled with CSS boxes and navigation hover effects.</p>
-        </div>
-        <div class="project-item">
+          <p>Multi-section institutional homepage featuring a navigation bar with hover transitions and styled course cards.</p>
+          <a href="../practical-3-college-webpage/index.html" class="project-link">Open Project &rarr;</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta">JavaScript</div>
           <h3>Simple Calculator</h3>
-          <p>A JavaScript calculator for basic arithmetic operations.</p>
-        </div>
+          <p>Interactive browser calculator supporting addition, subtraction, multiplication, division, and input checks.</p>
+          <a href="../practical-4-calculator/index.html" class="project-link">Open Project &rarr;</a>
+        </article>
       </div>
     </section>
 
-    <section id="contact" class="card">
-      <h2>Contact</h2>
-      <p>
-        GitHub: <a href="https://github.com/Aditiya-a" target="_blank">github.com/Aditiya-a</a>
-      </p>
-
-      <form id="contact-form" class="contact-form">
-        <label for="visitor-name">Leave a short note:</label>
-        <div class="contact-row">
-          <input type="text" id="visitor-name" placeholder="Your name" required>
-          <button type="submit">Send Message</button>
+    <section id="contact" class="card section-block">
+      <div class="section-header">
+        <h2>Contact</h2>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-info">
+          <p class="body-copy">
+            You can view my code and practical work on GitHub:
+          </p>
+          <a href="https://github.com/Aditiya-a" target="_blank" rel="noopener noreferrer" class="github-pill">
+            github.com/Aditiya-a
+          </a>
         </div>
-        <p id="contact-status" class="js-message"></p>
-      </form>
+
+        <form id="contact-form" class="contact-form">
+          <label for="visitor-name">Leave a short note</label>
+          <div class="contact-row">
+            <input type="text" id="visitor-name" placeholder="Enter your name" required>
+            <button type="submit" class="btn btn-primary">Send Note</button>
+          </div>
+          <p id="contact-status" class="status-text" aria-live="polite"></p>
+        </form>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>&copy; <span id="year"></span> Aditya Raj</p>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Aditya Raj</p>
+      <a href="#home">Back to top</a>
+    </div>
   </footer>
 
   <script src="script.js"></script>
